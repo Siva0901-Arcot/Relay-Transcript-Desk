@@ -30,14 +30,6 @@ In `.env`, fill in the client ID, client secret, the exact approved scope string
 
 To run it in a browser during development instead, run `npm run start:web` and open `http://localhost:4173`.
 
-## Share through a private GitHub repository
-
-1. Check that `.env` is ignored by Git (`.gitignore` already excludes it). Commit `.env.example`, source files, `package.json`, and this guide, but never a populated `.env`, OAuth secret, access token, or real transcript export.
-2. On GitHub, create a **Private** repository. Push this project using GitHub Desktop or the commands GitHub provides for an existing repository. Keep the repository private and invite collaborators by their GitHub account with the minimum access they need.
-3. Send collaborators the private repository link and this README. Each person clones it, installs Node.js, runs `npm install`, creates their own `.env`, and uses their own approved Webex credentials. Do not distribute one shared OAuth client secret over chat or email.
-4. Revoke and replace any credential that was ever committed, even if the repository was private. Private repositories limit visibility but do not replace secret management.
-
-If you want nontechnical users to install the app without Node.js or Terminal, the next release task is to build, test, and sign macOS and Windows installers (for example a notarized `.dmg` and a signed Windows installer), then share those releases separately from the source repository.
 
 ## What the current implementation does
 
