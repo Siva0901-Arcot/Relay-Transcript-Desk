@@ -1,0 +1,9 @@
+{
+  "name": "relay-transcript-desk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Webex Contact Center transcript export desktop app",
+  "main": "src/main.cjs",
+  "scripts": { "start": "electron .", "start:web": "node src/server.cjs" },
+  "devDependencies": { "electron": "^34.0.0" }
+}
